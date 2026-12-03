@@ -533,7 +533,40 @@
                         <li><strong>Submit a public comment to DHHS:</strong> Email <a href="mailto:DHHS.MedicaidSPA@nebraska.gov" style="color: white; text-decoration: underline;">DHHS.MedicaidSPA@nebraska.gov</a>, or mail DHHS Nebraska Medicaid, 301 Centennial Mall South, P.O. Box 95026, Lincoln, NE 68509-5026</li>
                         <li><strong>Attend the regulatory hearing:</strong> January 5, 2027, 10:00 AM, Nebraska State Office Building, Lincoln (Lower Level Meadowlark Conference Room) — or email <a href="mailto:DHHS.Regulations@Nebraska.gov" style="color: white; text-decoration: underline;">DHHS.Regulations@Nebraska.gov</a></li>
                         <li><strong>Contact DHHS leadership:</strong> CEO Steve Corsi (<a href="mailto:steve.corsi@nebraska.gov" style="color: white; text-decoration: underline;">steve.corsi@nebraska.gov</a>) or Division of Disability and Aging Director Tony Green (<a href="mailto:Tony.Green@nebraska.gov" style="color: white; text-decoration: underline;">Tony.Green@nebraska.gov</a>)</li>
+                        <li><strong>Contact the Governor's Office:</strong> <a href="https://governor.nebraska.gov/contact-governor" target="_blank" rel="noopener" style="color: white; text-decoration: underline;">Submit a message here →</a></li>
                     </ul>
+                </div>
+
+                <div style="background: white; color: var(--text-dark); padding: 1.75rem; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <p style="margin-bottom: 0.5rem; font-weight: 700; font-size: 1.1rem; color: var(--primary-navy);">✉️ Need help getting started? Use this template:</p>
+                    <p style="margin-bottom: 1rem; color: var(--text-medium); font-size: 0.95rem;">Copy the letter below, personalize it with your name and (optionally) your own story, and send it to any of the contacts above.</p>
+                    <pre id="email-template" style="background: var(--background-light); border: 1px solid var(--border); border-radius: 6px; padding: 1.25rem; white-space: pre-wrap; font-family: 'Open Sans', -apple-system, sans-serif; font-size: 0.95rem; line-height: 1.7; color: var(--text-dark); margin-bottom: 1rem;">I am writing to express my strong opposition to the proposed elimination of Assistive Technology, Home Modifications, and Vehicle Modifications from Nebraska's Medicaid Home and Community-Based Services waivers beginning July 1, 2027.
+
+These services are not luxuries. They are essential to the safety, dignity, communication, accessibility and independence of children and adults living with disabilities.
+
+Eliminating these benefits does not eliminate the need for them. It simply shifts the financial and physical burden onto individuals with disabilities, their families and caregivers.
+
+These proposed changes could increase caregiver burden, financial hardship, social isolation and the risk of institutionalization.
+
+I respectfully urge Nebraska's leaders to:
+
+• Preserve assistive technology, home modifications and vehicle modifications.
+• Protect access to paid family caregiving and respite services.
+• Consider the long-term human and financial consequences of these proposed changes.
+• Work directly with the disability community to identify sustainable alternatives.
+
+Fiscal responsibility should not come at the expense of our most vulnerable community members.
+
+Nebraska should be working to remove barriers for individuals with disabilities, not create additional ones.
+
+Please stand with Nebraska's disability community and take action to protect these essential services.
+
+I respectfully request a response outlining your position and what actions you will take to address these concerns.
+
+Sincerely,
+[Your Name]
+[City, State]</pre>
+                    <button id="copy-template-btn" onclick="copyEmailTemplate()" style="display: inline-block; background: var(--primary-red); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: 600; font-size: 1rem; cursor: pointer; transition: all 0.3s ease;">📋 Copy Template</button>
                 </div>
 
                 <p style="margin-bottom: 0; font-size: 0.95rem; opacity: 0.9;">Source: OpenSky Policy Institute &amp; Nebraska Appleseed budget briefing, November 24, 2026. More detail on waiver changes is available at <a href="https://dhhs.ne.gov/Pages/DDA-Provider-Bulletins.aspx" target="_blank" rel="noopener" style="color: white; text-decoration: underline;">dhhs.ne.gov/Pages/DDA-Provider-Bulletins.aspx</a>.</p>
@@ -781,6 +814,22 @@
         function toggleMobileMenu() {
             const menu = document.getElementById('nav-menu');
             menu.classList.toggle('mobile-open');
+        }
+
+        function copyEmailTemplate() {
+            const text = document.getElementById('email-template').innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = document.getElementById('copy-template-btn');
+                const originalText = btn.textContent;
+                btn.textContent = '✓ Copied!';
+                btn.style.background = '#28a745';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.style.background = 'var(--primary-red)';
+                }, 2000);
+            }).catch(() => {
+                alert('Could not copy automatically — please select and copy the text manually.');
+            });
         }
     </script>
 </body>
