@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- SEO Meta Tags -->
     <title>Rare Disease Resources in Nebraska | Specialists, Support & Advocacy</title>
     <link rel="canonical" href="https://nebraska-rare.org/resources.html" />
     <meta name="description" content="Find rare disease specialists at UNMC and Boys Town, access clinical trials, support programs, financial assistance, advocacy resources, and Medicaid information across Nebraska.">
     <meta name="keywords" content="rare disease specialist Nebraska, UNMC rare disease clinic, Boys Town genetics, rare disease support Nebraska, Nebraska rare disease programs, rare disease advocacy Nebraska, DHHS Nebraska, Medicaid waiver Nebraska, DAC Nebraska, Olmstead Nebraska, rare disease healthcare Nebraska">
     <meta name="author" content="Nebraska RARE">
-    
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nebraska-rare.org/resources.html">
     <meta property="og:title" content="Rare Disease Resources in Nebraska | Nebraska RARE">
     <meta property="og:description" content="Find specialists, support programs, advocacy resources, and Medicaid information for rare diseases in Nebraska">
     <meta property="og:site_name" content="Nebraska RARE">
-    
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://nebraska-rare.org/resources.html">
@@ -34,21 +34,21 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    
+
     gtag('config', 'G-YZJ1HD6PD2');
     </script>
-    
+
     <!-- Favicons -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    
+
     <style>
         :root {
             --primary-navy: #002743;
@@ -245,6 +245,105 @@
             display: block;
         }
 
+        .video-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .video-card:hover {
+            border-color: var(--primary-red);
+            box-shadow: 0 8px 20px rgba(0, 39, 67, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .video-thumb-wrap {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+            background: var(--primary-navy);
+        }
+
+        .video-thumb-wrap iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-card-body {
+            padding: 1.5rem;
+        }
+
+        .video-card-body h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-red);
+        }
+
+        .video-card-body p {
+            color: var(--text-medium);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .video-meta {
+            display: inline-block;
+            background: var(--background-light);
+            color: var(--primary-navy);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            margin-bottom: 0.75rem;
+        }
+
+        .channel-cta {
+            background: var(--background-light);
+            border: 2px dashed var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .channel-cta h3 {
+            font-size: 1.2rem;
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+        }
+
+        .channel-cta p {
+            color: var(--text-medium);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .channel-cta a {
+            display: inline-block;
+            background: var(--primary-red);
+            color: white;
+            padding: 0.7rem 1.4rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .channel-cta a:hover {
+            background: var(--primary-navy);
+            color: white;
+        }
+
         /* Footer */
         footer {
             background: var(--primary-navy);
@@ -402,13 +501,41 @@
     <section>
         <div class="container">
 
+            <!-- Video Walkthroughs -->
+            <div class="resource-category">
+                <h2>📺 Advocacy Video Walkthroughs</h2>
+                <p style="color: var(--text-medium); margin-bottom: 2rem; font-size: 1.05rem;">Step-by-step videos to help you take action — from submitting public comments to navigating Medicaid programs.</p>
+
+                <div class="resource-grid">
+
+                    <div class="video-card">
+                        <div class="video-thumb-wrap">
+                            <iframe src="https://www.youtube.com/embed/b5EmnPZW8iY" title="How to Submit Public Comment to CMS" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="video-card-body">
+                            <span class="video-meta">4 min watch</span>
+                            <h3>How to Submit Public Comment to CMS</h3>
+                            <p>A step-by-step walkthrough showing families exactly how to find an open federal rule and submit a public comment that gets read — in about 5 minutes.</p>
+                            <a href="https://youtu.be/b5EmnPZW8iY" target="_blank" rel="noopener">Watch on YouTube →</a>
+                        </div>
+                    </div>
+
+                    <div class="channel-cta">
+                        <h3>More videos coming soon</h3>
+                        <p>Subscribe to our YouTube channel for new advocacy walkthroughs, family stories, and policy updates as they're released.</p>
+                        <a href="https://www.youtube.com/channel/UC6j98YDWcNYayLTGr7Uwfvg" target="_blank" rel="noopener">Visit Our Channel →</a>
+                    </div>
+
+                </div>
+            </div>
+
             <!-- Nebraska Advocacy & Policy -->
             <!-- REPLACE the entire "Nebraska Advocacy & Policy" resource-category div in resources.html with this -->
 
             <div class="resource-category">
                 <h2>🏛️ Nebraska Advocacy & Policy</h2>
                 <p style="color: var(--text-medium); margin-bottom: 2rem; font-size: 1.05rem;">The following resources are provided through the Nebraska Department of Health and Human Services (DHHS) and are particularly relevant to rare disease families navigating disability services and Medicaid programs.</p>
-                
+
                 <div style="background: var(--background-light); border-radius: 12px; border: 2px solid var(--border); overflow: hidden;">
                     <div style="padding: 1.25rem 1.5rem; border-bottom: 2px solid var(--border); display: flex; align-items: center; gap: 0.75rem;">
                         <span style="font-size: 1.8rem;" aria-hidden="true">🏛️</span>
@@ -580,40 +707,40 @@
 
                 </div>
             </div>
-            
+
             <!-- Caregiver Support -->
             <div class="resource-category">
                 <h2>🤲 Caregiver Support</h2>
                 <div class="resource-grid">
- 
+
                     <div class="resource-card">
                         <span class="resource-icon">📞</span>
                         <h3>Caregiver Action Network</h3>
                         <p>National family caregiver organization offering a free Caregiver Help Desk, peer support, and educational resources for anyone caring for a loved one with a chronic or rare condition.</p>
                         <a href="https://www.caregiveraction.org" target="_blank" rel="noopener">Visit Website →</a>
                     </div>
- 
+
                     <div class="resource-card">
                         <span class="resource-icon">🎖️</span>
                         <h3>Elizabeth Dole Foundation</h3>
                         <p>Supports military and veteran caregivers through its Hidden Heroes campaign, connecting families with vetted resources, peer community, and financial assistance.</p>
                         <a href="https://www.elizabethdolefoundation.org" target="_blank" rel="noopener">Visit Website →</a>
                     </div>
- 
+
                     <div class="resource-card">
                         <img src="images/partner-logos/wabt-logo.png" alt="We Are Brave Together logo" style="height: 60px; width: auto; margin-bottom: 1rem;">
                         <h3>We Are Brave Together</h3>
                         <p>International nonprofit community for mothers caring for a child or adult child with a disability, rare diagnosis, or complex medical needs, offering support groups, retreats, and mentoring.</p>
                         <a href="https://www.wearebravetogether.org" target="_blank" rel="noopener">Visit Website →</a>
                     </div>
- 
+
                     <div class="resource-card">
                         <img src="images/partner-logos/raregivers-logo.png" alt="Raregivers.global logo" style="height: 45px; width: auto; margin-bottom: 1rem;">
                         <h3>Raregivers.global</h3>
                         <p>Global community celebrating and supporting caregivers of those with rare, chronic, and complex conditions through recognition programs and caregiver-centered resources.</p>
                         <a href="https://www.raregivers.global" target="_blank" rel="noopener">Visit Website →</a>
                     </div>
- 
+
                 </div>
             </div>
 
